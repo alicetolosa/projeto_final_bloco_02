@@ -11,7 +11,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
   port: 3306,
   username: 'root',
   password: 'root',
-  database: 'db_farmacia',
+  database: 'db_farmaciaa',
   entities: [],
   synchronize: true,
 })
